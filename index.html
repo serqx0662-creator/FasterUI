@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>FasterUI</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <section class="hero-section">
+        <header class="header">
+          <div class="header__container">
+            <svg class="header__logo logo">
+              <use href="./images/icons/svg-sprite.svg#logo"></use>
+            </svg>
+
+            <div class="header__nav-wrapper">
+              <nav class="nav">
+                <a href="#" class="nav__link active">Home</a>
+                <a href="#about" class="nav__link">About</a>
+                <a href="#how-it-works" class="nav__link">How it Works</a>
+                <a href="#services" class="nav__link">Services</a>
+              </nav>
+
+              <div class="auth auth--mobile">
+                <a href="#" class="btn btn-ghost">Sign In</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+              </div>
+            </div>
+
+            <div class="auth auth--desktop">
+              <a href="#" class="btn btn-ghost">Sign In</a>
+              <a href="#" class="btn btn-primary">Sign Up</a>
+            </div>
+
+            <button class="burger" aria-label="Toggle menu">
+              <span class="burger__line"></span>
+              <span class="burger__line"></span>
+              <span class="burger__line"></span>
+            </button>
+          </div>
+        </header>
+
+        <div class="hero-banner">
+          <div class="hero-banner__background">
+            <img
+              src="./images/hero-effect.svg"
+              alt="Hero background effect"
+              class="hero-banner__bg-image"
+            />
+          </div>
+
+          <div class="hero-banner__content">
+            <h1 class="hero-banner__title">
+              Awesome UI Dark<br />
+              Template for<br />
+              Webflow Agency
+            </h1>
+
+            <a href="#" class="btn btn-primary hero-banner__cta">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="what-we-do" id="services">
+        <div class="container">
+          <h2 class="what-we-do__title">What We do</h2>
+
+          <div class="what-we-do__grid">
+            <div class="service-card">
+              <div class="service-card__icon">
+                <svg width="24" height="24">
+                  <use href="./images/icons/svg-sprite.svg#web-design"></use>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Web Design</h3>
+              <p class="service-card__description">
+                From concept to launch, we create stunning, user-centric
+                websites that elevate your brand and engage your audience.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-card__icon">
+                <svg width="24" height="24">
+                  <use href="./images/icons/svg-sprite.svg#ui-ux"></use>
+                </svg>
+              </div>
+              <h3 class="service-card__title">UI/UX Design</h3>
+              <p class="service-card__description">
+                From concept to launch, we create stunning, user-centric
+                websites that elevate your brand and engage your audience.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-card__icon">
+                <svg width="24" height="24">
+                  <use href="./images/icons/svg-sprite.svg#responsive"></use>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Responsive Design</h3>
+              <p class="service-card__description">
+                From concept to launch, we create stunning, user-centric
+                websites that elevate your brand and engage your audience.
+              </p>
+            </div>
+
+            <div class="service-card service-card--tall">
+              <div class="service-card__icon">
+                <svg width="24" height="24">
+                  <use href="./images/icons/svg-sprite.svg#ecommerce"></use>
+                </svg>
+              </div>
+              <h3 class="service-card__title">E-commerce Solutions:</h3>
+              <p class="service-card__description">
+                From concept to launch, we create stunning, user-centric
+                websites that elevate your brand and engage your audience.
+              </p>
+              <div class="service-card__image">
+                <img src="./images/ecommerce.png" alt="E-commerce example" />
+              </div>
+            </div>
+
+            <div class="service-card service-card--wide service-card--featured">
+              <div class="service-card__content">
+                <div class="service-card__icon">
+                  <svg width="24" height="24">
+                    <use href="./images/icons/svg-sprite.svg#webflow"></use>
+                  </svg>
+                </div>
+                <h3 class="service-card__title">Webflow</h3>
+                <p class="service-card__description">
+                  From concept to launch, we create stunning, user-centric
+                  websites that elevate your brand and engage your audience.
+                </p>
+              </div>
+              <div class="service-card__image">
+                <svg width="90" height="60">
+                  <use href="./images/icons/svg-sprite.svg#webflow-big"></use>
+                </svg>
+              </div>
+            </div>
+
+            <div class="service-card">
+              <div class="service-card__icon">
+                <svg width="24" height="24">
+                  <use href="./images/icons/svg-sprite.svg#custom-dev"></use>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Custom Development</h3>
+              <p class="service-card__description">
+                From concept to launch, we create stunning, user-centric
+                websites that elevate your brand and engage your audience.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="check-work" id="work">
+        <div class="check-work__effect" aria-hidden="true">
+          <img src="./images/untitled-effect-bg.png" alt="" />
+        </div>
+        <div class="container">
+          <div class="check-work__header">
+            <button
+              class="check-work__nav check-work__nav--prev"
+              aria-label="Previous"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M15 18L9 12L15 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+
+            <div class="check-work__title-wrapper">
+              <h2 class="check-work__title">Check our Work</h2>
+              <p class="check-work__description">
+                Take a look at some of our recent projects to see how we've
+                helped businesses like yours succeed online.
+              </p>
+            </div>
+
+            <button
+              class="check-work__nav check-work__nav--next"
+              aria-label="Next"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M9 18L15 12L9 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="swiper check-work__slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="project-card">
+                <img
+                  src="./images/image1.png"
+                  alt="Project 1"
+                  class="project-card__image"
+                />
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="project-card">
+                <img
+                  src="./images/image2.png"
+                  alt="Project 2"
+                  class="project-card__image"
+                />
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="project-card">
+                <img
+                  src="./images/image3.png"
+                  alt="Project 3"
+                  class="project-card__image"
+                />
+              </div>
+            </div>
+
+            <!-- duplicates for smooth loop -->
+            <div class="swiper-slide">
+              <div class="project-card">
+                <img
+                  src="./images/image1.png"
+                  alt="Project 1 duplicate"
+                  class="project-card__image"
+                />
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="project-card">
+                <img
+                  src="./images/image2.png"
+                  alt="Project 2 duplicate"
+                  class="project-card__image"
+                />
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="project-card">
+                <img
+                  src="./images/image3.png"
+                  alt="Project 3 duplicate"
+                  class="project-card__image"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+        <section class="rating container">
+            <div class="rating__card">
+                <div class="rating__avatars">
+                    <img src="images/Ellipse1.svg" alt="avatar">
+                    <img src="images/Ellipse2.svg" alt="avatar">
+                    <img src="images/Ellipse3.svg" alt="avatar">
+                    <img src="images/Ellipse4.svg" alt="avatar">
+                    <img src="images/Ellipse5.svg" alt="avatar">
+                </div>
+                <div class="rating__text">
+                    <p>5.0 <span class="rating__text__gray">Based On</span> 145 <span class="rating__text__gray">Reviews</span></p>
+                    <div class="rating__stars">★ ★ ★ ★ ★</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing container" id="pricing">
+            <div class="pricing__wrap">
+                <div class="pricing__left">
+                    <h2 class="pricing__title">Pricing</h2>
+                    <p class="lead">Take a look at some of our recent projects to see how we've helped businesses like yours succeed online.</p>
+                    <div class="schedule-card">
+                        <h3>Let's Schedule a Meeting</h3>
+                        <button class="btn btn-primary">Schedule Meeting</button>
+                    </div>
+                </div>
+            <div class="pricing__card">
+                <div class="pricing__header">Unlimited Services</div>
+                <p class="pricing__lead">Take a look at some of our recent projects to see how we've helped businesses like yours succeed online.</p>
+
+                <div class="pricing__features">
+                    <ul class="pricing__list">
+                        <li><span class="icon-check">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M8 12.25L10.5 14.75L16 9.25M21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12Z" stroke="#252432" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+                        </span> Unlimited requests</li>
+                        <li><span class="icon-check">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M8 12.25L10.5 14.75L16 9.25M21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12Z" stroke="#252432" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+                        </span> Unlimited requests</li>
+                        <li><span class="icon-check"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M8 12.25L10.5 14.75L16 9.25M21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12Z" stroke="#252432" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></span> Unlimited requests</li>
+                    </ul>
+                    <ul class="pricing__list">
+                        <li><span class="icon-check">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M8 12.25L10.5 14.75L16 9.25M21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12Z" stroke="#252432" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+                        </span> Unlimited requests</li>
+                        <li><span class="icon-check">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M8 12.25L10.5 14.75L16 9.25M21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12Z" stroke="#252432" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+                        </span> Unlimited requests</li>
+                        <li><span class="icon-check">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M8 12.25L10.5 14.75L16 9.25M21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12Z" stroke="#252432" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+                        </span> Unlimited requests</li>
+                    </ul>
+                </div>
+
+                <div class="pricing__price-wrap">
+                    <div class="pricing__price">$3,250 <span class="muted">/mo</span></div>
+                    <span class="arrow">→</span>
+                </div>
+        </section>
+
+        <section class="faq container" id="faq">
+            <div class="faq__wrap">
+
+                <div class="faq__left">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <div class="faq__effect" aria-hidden="true">
+                        <img src="./images/Untitled-effect-bg2.png" alt="" />
+                    </div>
+                </div>
+
+                <div class="faq__right">
+
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="true">
+                            How can I contact Inky Team?
+                            <span class="faq__toggle">−</span>
+                        </button>
+                        <div class="faq__a" style="display: block;">
+                            You can reach us through our contact form on our website or by emailing us at <a href="mailto:hello@inky.com">hello@inky.com</a>. We typically respond within 24 hours.
+                        </div>
+                    </div>
+
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">
+                            What services do you offer?
+                            <span class="faq__toggle">+</span>
+                        </button>
+                        <div class="faq__a" style="display: none;">
+                            We offer web design, UI/UX development and maintenance.
+                        </div>
+                    </div>
+
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">
+                            Do you provide website maintenance services?
+                            <span class="faq__toggle">+</span>
+                        </button>
+                        <div class="faq__a" style="display: none;">
+                            Yes, we provide ongoing maintenance plans.
+                        </div>
+                    </div>
+
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">
+                            How long does it take to design and develop a website?
+                            <span class="faq__toggle">+</span>
+                        </button>
+                        <div class="faq__a" style="display: none;">
+                            The timeline varies depending on the project scope. Typically, a standard website takes 4-6 weeks from concept to launch.
+                        </div>
+                    </div>
+
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">
+                            Do you require a deposit for projects?
+                            <span class="faq__toggle">+</span>
+                        </button>
+                        <div class="faq__a" style="display: none;">
+                            Yes, we require a 50% deposit to begin work on your project.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact container" id="contact">
+            <h2 class="section-title">Let's Get in Touch</h2>
+            <div class="contact__wrap">
+
+                <form class="contact__form">
+                    <div class="contact__field">
+                        <label for="email">email</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required />
+                    </div>
+
+                    <div class="contact__field">
+                        <label for="name">name</label>
+                        <input type="text" id="name" name="name" placeholder="full name" required />
+                    </div>
+
+                    <div class="contact__field">
+                        <label for="message">message</label>
+                        <textarea id="message" name="message" placeholder="write your message...." rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Get in Touch</button>
+                </form>
+
+            </div>
+        </section>
+
+        <div class="footer__bg-effect" aria-hidden="true">
+            <img src="./images/Group.png" alt="" />
+        </div>
+        <footer class="footer">
+            <div class="footer__container">
+                <div class="footer__left">
+                    <svg class="footer__logo">
+                        <use href="./images/icons/svg-sprite.svg#logo"></use>
+                    </svg>
+                    <p class="footer__tagline">
+                        Ready to elevate your online presence? Contact us today to discuss your project and discover how we can bring your vision to life.
+                    </p>
+                    <div class="footer__copyright">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M3.11544 8.02607C3.20159 7.50361 3.37795 6.98115 3.6104 6.47461C5.00201 3.44215 8.95827 3.37934 11.6675 5.29632C11.8671 5.43753 12.1327 5.43753 12.3323 5.29632C15.0416 3.37934 18.9979 3.44215 20.3895 6.47461C20.6219 6.98115 20.7983 7.50361 20.8844 8.02607C22.0204 14.9158 14.4678 20 11.9999 20C9.53202 20 1.98019 14.9111 3.11544 8.02607Z" stroke="#8987A1" stroke-width="1.5" stroke-linejoin="round"/>
+                        </svg>
+                        Made with love powered by inkyy.com
+                    </div>
+                </div>
+
+                <div class="footer__right">
+                    <nav class="footer__nav">
+                        <a href="#" class="footer__link">Home</a>
+                        <a href="#" class="footer__link">About</a>
+                        <a href="#" class="footer__link">How It Works</a>
+                        <a href="#" class="footer__link">Services</a>
+                    </nav>
+
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect width="24" height="24" fill="#F5F8FF"/>
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M9.34384 17.9268C10.2305 17.9807 11.1161 18.0019 12 17.9999C12.8838 18.0019 13.7695 17.9807 14.6562 17.9268C15.4029 17.8814 16.1113 17.6341 16.7019 17.1524C17.2708 16.6885 17.6277 16.0671 17.8053 15.371C17.9695 14.728 17.9783 14.0816 17.9863 13.4977L17.9865 13.4862C17.9932 12.9924 17.9988 12.497 18 12.0011V12V11.9989C17.9988 11.503 17.9932 11.0076 17.9865 10.5138L17.9863 10.5023C17.9783 9.91841 17.9694 9.27203 17.8053 8.62894C17.6277 7.93285 17.2708 7.3115 16.7019 6.8476C16.1113 6.36594 15.4029 6.11864 14.6562 6.07324C13.7695 6.01932 12.8838 5.99807 12 6.00014C11.1161 5.99807 10.2305 6.01932 9.34384 6.07324C8.59713 6.11864 7.88872 6.36594 7.29805 6.8476C6.72915 7.3115 6.37226 7.93286 6.19463 8.62893C6.0305 9.27213 6.02167 9.91861 6.0137 10.5025L6.01355 10.5138C6.00679 11.0076 6.00116 11.503 6 11.9989V12V12.0011C6.00116 12.497 6.00679 12.9924 6.01355 13.4862L6.0137 13.4975C6.02167 14.0814 6.0305 14.7279 6.19463 15.3711C6.37226 16.0671 6.72915 16.6885 7.29805 17.1524C7.88872 17.6341 8.59713 17.8814 9.34384 17.9268ZM11.9989 17.0624C11.131 17.0644 10.265 17.0436 9.40075 16.991C8.82704 16.9561 8.31206 16.7696 7.89056 16.4259C7.49895 16.1065 7.23848 15.6699 7.10306 15.1393C6.96974 14.6168 6.95924 14.0767 6.95099 13.4734C6.94426 12.9811 6.93869 12.4902 6.93754 12C6.93869 11.5098 6.94426 11.0189 6.95099 10.5266C6.95924 9.92329 6.96974 9.38321 7.10306 8.86073C7.23848 8.33008 7.49895 7.89348 7.89056 7.57415C8.31205 7.23044 8.82704 7.0439 9.40075 7.00901C10.265 6.95645 11.131 6.93559 11.9989 6.93764H12H12.0011C12.8689 6.93559 13.735 6.95645 14.5992 7.00901C15.173 7.0439 15.6879 7.23043 16.1094 7.57414C16.501 7.89347 16.7615 8.33008 16.8969 8.86072C17.0302 9.3832 17.0407 9.92328 17.049 10.5266C17.0557 11.0189 17.0613 11.5097 17.0625 12C17.0613 12.4903 17.0557 12.9811 17.049 13.4734C17.0407 14.0767 17.0302 14.6168 16.8969 15.1393C16.7615 15.6699 16.501 16.1065 16.1094 16.4259C15.6879 16.7696 15.173 16.9561 14.5992 16.991C13.735 17.0436 12.8689 17.0644 12.0011 17.0624H12H11.9989Z" fill="#151515"/>
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M9.08545 12.0002C9.08545 13.6097 10.3903 14.9145 11.9998 14.9145C13.6093 14.9145 14.9141 13.6097 14.9141 12.0002C14.9141 10.3907 13.6093 9.08594 11.9998 9.08594C10.3903 9.08594 9.08545 10.3907 9.08545 12.0002ZM11.9998 13.9819C10.9053 13.9819 10.0181 13.0947 10.0181 12.0002C10.0181 10.9057 10.9053 10.0185 11.9998 10.0185C13.0943 10.0185 13.9815 10.9057 13.9815 12.0002C13.9815 13.0947 13.0943 13.9819 11.9998 13.9819Z" fill="#151515"/>
+                                <path d="M15.9427 8.74284C15.9427 9.12154 15.6357 9.42856 15.257 9.42856C14.8783 9.42856 14.5713 9.12154 14.5713 8.74284C14.5713 8.36415 14.8783 8.05713 15.257 8.05713C15.6357 8.05713 15.9427 8.36415 15.9427 8.74284Z" fill="#151515"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect width="24" height="24" fill="#F5F8FF"/>
+                                <path d="M17.2001 17.1999V13.4641C17.2001 11.6281 16.8049 10.2256 14.6629 10.2256C13.6301 10.2256 12.9416 10.7866 12.6611 11.3221H12.6356V10.3914H10.6084V17.1999H12.7249V13.8211C12.7249 12.9286 12.8906 12.0744 13.9871 12.0744C15.0709 12.0744 15.0836 13.0816 15.0836 13.8721V17.1871H17.2001V17.1999Z" fill="#151515"/>
+                                <path d="M7.16553 10.3916H9.28203V17.2001H7.16553V10.3916Z" fill="#151515"/>
+                                <path d="M8.224 7C7.54825 7 7 7.54825 7 8.224C7 8.89975 7.54825 9.46075 8.224 9.46075C8.89975 9.46075 9.448 8.89975 9.448 8.224C9.448 7.54825 8.89975 7 8.224 7Z" fill="#151515"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect width="24" height="24" fill="#F5F8FF"/>
+                                <path d="M17.5373 9.00464C16.8514 9.00464 16.2185 8.77741 15.7103 8.39408C15.1275 7.95466 14.7087 7.31007 14.5608 6.56713C14.5242 6.38356 14.5045 6.19413 14.5026 6H12.5433V11.3539L12.5409 14.2865C12.5409 15.0705 12.0304 15.7353 11.3226 15.9691C11.1172 16.0369 10.8954 16.0691 10.6644 16.0564C10.3696 16.0402 10.0933 15.9512 9.85317 15.8076C9.34214 15.5019 8.99567 14.9475 8.98628 14.3132C8.97149 13.3219 9.77289 12.5137 10.7635 12.5137C10.959 12.5137 11.1468 12.5456 11.3226 12.6036V11.1403V10.6142C11.1372 10.5868 10.9485 10.5724 10.7576 10.5724C9.67336 10.5724 8.65929 11.0231 7.93443 11.8351C7.38655 12.4487 7.05792 13.2315 7.00721 14.0524C6.94078 15.1308 7.33538 16.1559 8.10062 16.9122C8.21306 17.0233 8.33113 17.1263 8.4546 17.2214C9.11069 17.7263 9.91279 18 10.7576 18C10.9485 18 11.1372 17.9859 11.3226 17.9585C12.1118 17.8416 12.84 17.4803 13.4146 16.9122C14.1207 16.2144 14.5108 15.2878 14.515 14.3017L14.505 9.92246C14.8418 10.1823 15.2101 10.3973 15.6054 10.5642C16.2202 10.8236 16.872 10.9551 17.5429 10.9548V9.53209V9.00417L17.5373 9.00464Z" fill="#151515"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect width="24" height="24" fill="#F5F8FF"/>
+                                <path d="M12 18C8.69063 18 6 15.3109 6 12.0023C6 8.68909 8.69063 6 12 6C15.3094 6 18 8.68909 18 11.9977C18 15.3062 15.3094 18 12 18ZM17.0578 12.8189C16.8844 12.7626 15.4734 12.3449 13.8656 12.5984C14.5359 14.438 14.8078 15.9398 14.8594 16.2495C16.0125 15.4752 16.8328 14.2456 17.0578 12.8189ZM14.0016 16.7235C13.9266 16.273 13.6266 14.7055 12.9094 12.8377C12.9 12.8424 12.8859 12.8471 12.8766 12.8471C9.98437 13.8561 8.94844 15.86 8.85469 16.0477C9.72188 16.7235 10.8141 17.1271 12 17.1271C12.7078 17.1318 13.3875 16.9863 14.0016 16.7235ZM8.19375 15.4329C8.31094 15.2358 9.71719 12.9081 12.3609 12.0493C12.4266 12.0258 12.4969 12.007 12.5625 11.9883C12.4359 11.6973 12.2953 11.4063 12.1453 11.1201C9.58594 11.885 7.10156 11.8522 6.87656 11.8475C6.87656 11.8991 6.87188 11.9507 6.87188 12.0023C6.87656 13.3211 7.37344 14.5225 8.19375 15.4329ZM6.98438 10.9558C7.21406 10.9605 9.32344 10.9699 11.7234 10.3316C10.875 8.82049 9.95625 7.55338 9.825 7.37036C8.38594 8.04615 7.31719 9.36957 6.98438 10.9558ZM10.8 7.02307C10.9406 7.21079 11.8734 8.4779 12.7125 10.0219C14.5359 9.33672 15.3047 8.30426 15.3984 8.17286C14.4938 7.37036 13.3031 6.88228 12 6.88228C11.5875 6.88228 11.1844 6.93391 10.8 7.02307ZM15.9656 8.76418C15.8578 8.90966 15 10.0125 13.1063 10.7869C13.2234 11.0309 13.3406 11.2796 13.4484 11.5284C13.4859 11.6175 13.5234 11.7067 13.5609 11.7912C15.2672 11.5753 16.9594 11.9226 17.1281 11.9554C17.1141 10.7493 16.6828 9.63707 15.9656 8.76418Z" fill="#151515"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,133 @@
+.footer__bg-effect {
+  position: absolute;
+  bottom: -4711px;
+  left: 0;
+  width: 100%;
+  z-index: -1;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+// Footer Styles
+.footer {
+  max-width: 1280px;
+  margin: 0 auto;
+  border: 1px solid #D6DDED;
+  border-radius: 40px;
+  background: linear-gradient(122deg, #FFF 0%, #F6F9FF 96.81%);
+  padding: 80px 0 30px;
+  margin-bottom: 100px;
+  position: relative;
+
+  .footer__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+
+    @media (max-width: $mobile) {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 30px;
+    }
+  }
+
+  .footer__left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .footer__logo {
+      width: 187px;
+      height: 40px;
+      flex-shrink: 0;
+      margin-bottom: 10px;
+    }
+
+    .footer__tagline {
+      color: #8987A1;
+      font-size: 16px;
+      font-weight: 400;
+      max-width: 340px;
+      margin: 0;
+    }
+
+    .footer__copyright {
+      margin-top: 40px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      opacity: 0.6;
+
+      svg {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+
+  .footer__right {
+    display: flex;
+    flex-direction: column;
+    padding: 60px 0;
+    gap: 90px;
+
+    .footer__nav {
+      display: flex;
+      gap: 48px;
+
+      @media (max-width: $mobile) {
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .footer__link {
+        color: #8987A1;
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: $text-primary;
+        }
+      }
+    }
+
+    .footer__social {
+      display: flex;
+      justify-content: end;
+      gap: 16px;
+
+      .footer__social-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: #F5F8FF;
+        transition: all 0.3s ease;
+
+        svg {
+          width: 24px;
+          height: 24px;
+        }
+
+        &:hover {
+          transform: translateY(-2px);
+        }
+      }
+    }
+  }
+}

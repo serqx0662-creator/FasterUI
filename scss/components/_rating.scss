@@ -1,0 +1,20 @@
+.rating {
+  padding: 30px 0;
+  &__card {
+    background: #ffffff;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    border-radius: 22px;
+    max-width: 450px;
+    margin: 0 auto;
+    border: 1px solid #E4EAF8;
+    justify-content: center;
+    gap: 16px;
+    box-shadow: 0 6px 18px rgba(20, 40, 100, 0.06);
+  }
+  &__avatars img{width:36px;height:36px;border-radius:50%;margin-left:-16px;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+  &__text{font-weight:600; font-size:16px;}
+  &__text__gray{color: #8987A1; font-size: 16px; font-weight: 400;}
+  &__stars{color:#f5c542;margin-top:4px;font-size:16px}
+}

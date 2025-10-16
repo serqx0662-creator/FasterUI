@@ -1,0 +1,128 @@
+.faq {
+  max-width: 1140px;
+  padding: 60px 0;
+  position: relative;
+
+  .faq__effect {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    top: -88px;
+    left: -200px;
+    overflow: hidden;
+
+    img {
+      width: 600px;
+      height: 700px;
+      display: block;
+      mix-blend-mode: color-burn;
+    }
+  }
+
+  .faq__wrap {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+
+    @media (max-width: $mobile) {
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+
+  .faq__left {
+    flex: 0 0 30%; // Ширина левой колонки
+
+    .section-title {
+      color: #252432;
+      font-size: 60px;
+      font-weight: 700;
+      padding: 70px 0;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: $mobile) {
+      flex: 0 0 100%;
+      text-align: center;
+
+      .faq__effect {
+        margin-top: 20px;
+      }
+    }
+  }
+
+  .faq__right {
+    flex: 1; // Правая колонка занимает оставшееся пространство
+
+    .faq__item {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(20, 40, 100, 0.06);
+      overflow: hidden;
+      margin-bottom: 20px;
+
+      &:hover {
+        box-shadow: 0 12px 30px rgba(20, 40, 100, 0.1);
+      }
+    }
+
+    .faq__q {
+      gap: 10px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      background: transparent;
+      border: none;
+      font-size: 16px;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: #f5f7fe; // Светло-голубой фон при наведении
+      }
+
+      &:focus {
+        outline: 2px solid #4e47ff; // Обводка при фокусе
+        outline-offset: -2px;
+      }
+
+      .faq__toggle {
+        font-size: 24px;
+        font-weight: bold;
+        color: #4e47ff; // Цвет плюса/минуса
+        transition: transform 0.3s ease;
+      }
+
+      &[aria-expanded="true"] {
+        .faq__toggle {
+          transform: rotate(180deg); // Минус превращается в плюс при раскрытии
+        }
+      }
+    }
+
+    .faq__a {
+      padding: 20px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #8987a1; // Цвет серого текста
+
+      p {
+        margin: 0;
+      }
+
+      a {
+        color: #4e47ff;
+        text-decoration: underline;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: darken(#4e47ff, 10%);
+        }
+      }
+    }
+  }
+}
